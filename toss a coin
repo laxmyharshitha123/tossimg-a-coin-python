@@ -1,0 +1,11 @@
+initial_face = input()
+nof = int(input())
+if(nof % 2 ==0):
+     final_face = initial_face
+elif(nof %2 != 0 and initial_face = "H"):
+    final_face = "T"
+elif((nof %2 != 0 and initial_face = "T"):
+     final_face = "H"
+else:
+   print("invalid input")
+print("the toss is :,"final_face)
